@@ -1,0 +1,7 @@
+num=int(input("enter a number:"))
+if num>=1 and num<=100:
+          print("the number",num,"inbetween number")
+else:
+    print("the number",num,"is not between number")
+
+
